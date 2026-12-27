@@ -99,7 +99,7 @@ def parse(text, slot):
 ICON = "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAATyklEQVR4nO2beZxcVZXHv/e+96qqq3pf0510yIIkhJBoZEAWWSZsAhEBAwqMQBhAAQFHPyMzDqA4wrgrSATcopGghDUKgwQMypJoopCFJGRfIEnv3dW113v3zh/3VXVXdyWpDo3DfJzz+eSTrnr17nu/c8/yu+fcKxgijzDXupjFHsCqmmnjwb4UzWkajgJaXECAGHrfe0E0aNv8uUfAGwiWgbvomJ71u6AQW05E4QBzLcFi7w/hqc3lgeCdGi4KCFGjgKzWuOj3JvJBogEbgSMEEsho3SPgsVgmffspiY17cxhzv8/jeQSsi8F7pXLGWSEpFkSENSaqPRTK0wgBiPfqzA8VbfSgBVpLpFUpLOLa25dS+soTo2t+l8MKPqCcVl6uOvqaKmk9mNaaLMoFYf1fAb0/McrQnoO0g0LQp7xrT+pb+6McZpH746XK6WdUW/ZzSa08Dy0EQv5vv/xoikYrC6HLhLR6PffMD0fXLdXMtYQGsSIyvdF2rDUCGrJoLeBvB14KhBDGwcyborXyjViDEAgpyIderdFKm2sjFA3KQQgNHW7Wm/Gh+Lp2W4Be7lh3VQirsUdnXYGwRxPfMJEC4RuX9jxUMo3OZtGuiUvCkgjHQdg2SAGewktn0J4LGoRjI0MhZMDxlaFKfrQAmUW5NcJp7HG4S8DVYkXt0eOEJ9YLIco9E+VH3+elREiB9hQqlUal0ggBVlUFgXHNhCaNp+yIiYQmjMNpasBprEOGQwjLQmeyZNs7yezrJLl1B4nXNxBfu5Hs3naEbWNVREZkERq0hUBrHdOWnmZrLS4PS6sirl1PIKxRAy0EwpIGdDyBSmewwiHKjphIxYc+QOWJxxCZNZ3QpFZkWWhEQ6d376X3+Zfp+PljRF9ehQyHkI5TkjUIEB7Ki0i7Iq69y8Xy6hm/KxPyzJRWHvDOFSAlQghUKo0XT2BFwkRmTKX6rJOpPv0kIrOOGg5Y+aZcMIu5v3M2af4XUg7EC6XpeOhJdv7bN8h292KFQ2ivJJfwQkJaSa2eEyuqZ+yzEE2uCX6HbP7mxcCLJdDZLKHJh1H70TOou+hsyo97v7meg+Z5Bp8YwCmkND6/H9FKDQRL3/dzykis28TG868h09aBCAZAHdgdDGMUwkO3iT9Xz9SKkUfUvPhBzYvF0Z6i4tiZNM6bS90FZ2HXVheCxo/oojhQFU+SaevA7e7F7YmC1ti1VQQPG4vTUFccTDaLcByiL/6J9edeZRRQYjyQCGzvHcy8sC1UMoWXTFFx4jG03DKP2vPPQFjWAGhh0pwQAq01eXqhFKmdbxP702piK1eT3LKD9I63yOztQCVT6EzGPCMQwK6touqU4zjsv75IoKUpnx4BhOOgXY/KU4+j+uxT6H5qKXZ1RUmu4KG1fUjg/dzsdvUSOnwCY2/9DI2fuhBhDwAXUhpFKIXW2nweNIT2FKmtO4n9ZQ3Rl1fRv2oNKBe7phrhWIhAxE/7Gq+vn30LH8bt62fq4w+YWDDUirSmevYJdD3+7H4tbBgMDiHnCylRWRcvmaTpussYf+fncBpqBwG3DHCtzWfLQgDx1evpX/E6Y675pHEbx6b69JOoPv0kAGKvvcHbd8+n+6mlyPKIUVzuoZZFoLqR2Kq1uF09OI11BVaAv1Jxmhryzy5VRsT4hGVMXoYCHLHwu0z+4VdxGmp9/zbXEWZ2TRq0SKzfzJarv8i6Uz/Jts/eQfLNbWYwpQxIzwOtKf/AUUx55D5qLzgLrz+GsApfTaXTBMY2YVdX+oFz0Cz7rNHt6fVTYelGXbIFCCnxEkkCzQ1MeWQ+5R+cXmjquXfxZ92Lxnjr6/fT9sBDuD1RrPIwTkMtsiw4MOggt1CZLNKxabhkDl2Lny4AISyJSiapv/g8RMDJP2PgByawxv66zmhjBE5dmgKEQGWy2DVVHLnkx4SPOgLtuoau5pFr/2Utepe+zI7P/yfxtRuxqypx6mvJdvdSefJxBCeMG0hhgx9hmZQWX7PBDJWzbl+ZkQ9MZ8x1l4IfTwY/V0iB19dP3wuvYoXLSuUCI1OAzmSYfP/XioNXCqQErdl1+3d4+5sPAuDU16E9z5i58qj/xBz/97rQ+XxQKpmi6/FnkaGgASElOusigwEOv/8uQ3s9VeAe2lMI26JtwaOkNu/Arq3Ou+SoKEBYFm5vlPqLz6V2zmy06xWAz82m29fPlnn/Stfjz2DX1Ji057rGepIpyqZMpnbObH/MwtnXSiEsi64nnyOxbhN2TaWxAqVQySRHPPQ9yo+dWQS8h7AtUpu389bd87HKIyNaHJWkALRGWJKmqy/2I++ga8rMXLatk40XXkf/q3/Fqa9Hu67J+T5YN5Gg/tLzsSrLh/svIIREZ7Psm78Q4VggLUinUekMkx+8m7q55w67L/fZ7e7lzUtvweuJYlWER2T+cLAs4Pt+oKWJyMxpfv6XecUgwO3rZ+OFnya6/DXshloz60Pvb26i8YqLTHwakqO154EU9Dy9jP7lr2FXVxlWCRyx8Ls0Xvnx4eBdF2FZZPd1sOFj1xJ/fT1WZWTE4EtSgHZd7LoarMrywhf38/C2G24n+uoqnPpadNYtvN2SeP1x6i44i2BrszHPocFPSrTnsef7P0MGA2S7egiOHcO0p39G3dxzjMvlmKW/YBK2TWzVGt4443JfaRX5esLoKkBrE4X7oniJ5MDXfvrrXvI8nYue8sFnh9/ueljlYZqu+YSPdsh1nyr3Pf8K0Zf+jEqlqT1vNtNf/BWVJx2T9/HBykII9v3wl6w/+wqSW3a+I/AlKUAGA6R37yWxZqPP7gaIRuevfwuWpNhaSlgWXn+c6rNOJvL+acNTn/YBac3O276NjISYdO9XmPrEAwTGNhWavdaoVJre515izfEXsvn6L6CSKayKyCGVxkpXAOSZ3Z57FuQJh3Zdo5xwCOUmi3NvP3g2f/qy/OeCy8qwxe4lzxMa38L7Vz7NmOsvN79TugA8QpBt7yK2cg3hIw+n4YKPERjXgtfXj9vbb55/gKX0AeGtqJ5xUBUKKXGj/bT+x0203nFT/vvMvg42XXIjsVVrEaGBdbiQEi+eoPwfZjJ92SKfIhd/wfTuvQRbmw1W1zOlsxzw/AuIYcTJ7emjf8VrtP/8MbqXLEUIiSwLjnIW8EUrhVVRzu6v3cuGj11L929eILVlJyhN1T+egMpk8oVOM6qJ/o1XfRxh2wfMzcHWZrTrmXW9bfn1Q0Ov8/988DrjF0+1xq6pouYjpzLlV/cy9dH7cZob8WKJYSn2YFKSBeR/7FsCQmLXVoHWeP1xZDAw6EcCnckSaGlk5sqnsKoqC1duvuRmaigpyuxpI7OnnWx7JyqeRIQCBMc1UzZ1cmEpbVBFWFgW6e27WX/uPNI73kKUhQw7LUFGtBzWSmFXVZiaUjIFgAwFC8xVWBI3nqDuorOxqiqLEp9cfABwO3uIvvoX+pYtJ/aXtaS37cbt60el0waEkMiyEMFxY2j650tovnlevh6RT49Zl+DEVt638Dusm31ZyeBHrAAYmDkGB6nB110Pq6Kc+k98NKeSIQNgUt+LK+j45ZP0LVtOevcetOsiAwFEIIBwbOyA41uNaYSkd+1h2+dvRyVTjPvSjQW0WDg22vUo/+DRNFwyh7YfPVzymuDQO0B6eC1eWBIVT1B5wiwiM6YWzDTkIj8k1m1iw3lX0/6zxbid3dhVFTh1NchI2MQB37zNQsqQHxkKYkdq6Fi0BJVMmXELAqV5p7oLzsyPUYqMbgtMCLTrUX/Jeebvoabov9Te+b/AjfdilYdRWReVyqCV34Pez4vnxtJKFSU+uYpxcGJrfs1RSmls9NpgQqDSGQJjx1Bzzmnmq6Hrdssi295F/PUNVMyahSwLodJpsp09ZPe2oz3PUO4iZW0hBV4mQ2hiqyFAShfN/cJxjHsOoeX7k1FTgLBtvP4YleefgdNUP5z5+bNhVVUw7ZkFWOEgINCeh9sTJf76G7Q9+DDdz7yIVR4ebgnC1AbqLz4XyC3DBy2QMF7g9UZRyfRwF9mPjIoLCNtCJRIoN0XdBWcNdHaHiFYKGQxgV1eYYBdwkGUhAi2N1JxzGlOffJDm6y/Hi8YKMoewTN+hfNZ06i8+b1hsMYObmJTctA0Vj5fMB96ZBfhcPtvZQ/joKRz+HzdS+9HTAV089UnTK0xt2k5iwxZSW3eQ3r0XlUyBhtCkVtzeaGEQy3WCPMWEb9yK9NtfwxTgx4De3786ouXBISsgVyHWSjH2C9fQettNw5bMefGJ0Nvf+hEdDz1B5q19uL3RgZa47x5aK4TjFFR2hGWR7exkwt23UjX7xOLglUb464Xe517CioRLrgwdkgKEbeP19RMY28Sk++7MBz1TLhs+8whBevce3vraD/BiCazysCFUgzZFmIEZaJRi8numo5OW669g7K2fKU6q8BUnLdp/8RiZXXtwGmpRmeHL81FRgLBt3J4+yo+dwZRF95gqbyZjfHooeAbqfd1LnseLxnDqa1CZ7IEXLX5rPdvRSdO8S5h075eLVpKBgbJceyf75v8SEQzg9sWQoUBJaXBkjRHbwu3po+rU45j2zAKCE8ah0gZ8/4rXSO9820c9iBpLCUrR/eRShC1RB2NnPshsZzctN1/N+3789Xx/sRggrUy+3/3le0hu30qwtYXyY2cgHHt0s4CwJF40TmTWUUxZPB+7uhKVziCDAdoXPMqmy24p0vc3a/7E+s3EVq5GhsNwgJkXto1Op1HJFBO++SUmfu/2QReLgPfL811P/I49D/yUujkf4ehXFjPttz/FikRKIkOlKcBf4dl11UxZ9H3smiq0D75j4RNsuupmQpMPG9az0z6h6V22Arevv6iL5MYXto3b3YtdV8PUx+9n7BeuGQhkRcGb8nxs5Rq2XvclpB2g+bNX4DTUoUv0/5IVIKTEjSUY/9XPEzp8AjqdQQQDRP/4Z7becBvCChKa1FoAGjC7DIG+37+6X34ubAtcj2xnNzXnnsbRf3yEmo+cmq877h+8RXLjVt685Aa8/hh2ZQ3B1hYz60OzxDtSgDQkpPKEWTRecaF5eMDBi8bYeuMdJgghB7E3H6S/FyDb3kX8tTeQodAQ5ZjCh9vViywPM+m+OzlyyY8JHjZ2v9HegHcN+A1b2DDnajJ7O7ArInixOKntu819njfwHgeRg3eGpOH4jVfORdi2CXq2RcfDS0is3UBgTCNeIomXSOVJCwx0jJIbtpBt78rXDXKz6kVjIAQNl55P61duITT5MJ/NURy8T4aEbRN9ZRWbLr2ZbHsXVsQsqIRtse2G2wkf9T4ybZ240ZjpYB0kEB5YAcIUG5zGOqpmn2C+8s2r99kXEbbZnWGVBYm+vBKdySICjgl+fixw+/rRmQyyohzluvmtNJUnH8u4Wz9D9ZkfNvhys14sZvnBVNgWnb/6DVuvvw2dzhjCk2vNOw7Zjm56nv0DwraNwkuQgzRGJCqdJjRhHMHxLf5X5hZTf5OARoZCJDduY8s1t5LZ227qen5Q6136MiBwe3pR8QQVJx7DlF//gOkvLDLglSqsAg8R7XqDGq/fZdM//Qt4nl8AHZRStTaFlKoKZLisJPBwEAsQArSrsGuqBra7+KZdc85pdD//ArIshLAkdnUFnb9+muhLKwlObEVnXZIbt5Du2EuoZTzVs0+g4VMX5neEAMVpbU4GzXpqy0623XQHPf/9B5zaanS+PzFUWxrtjaxPcHAm6Bc5gPweQLSm+cYryOxtp33Bo7i9URN4LIvUjrdIv72PQHMjVaccR+2c06k87fh86dsA97fOFAOf93VjEW0/eYRdt3+bbHsXTn3NO+oCFYV3wKqwEOh0huBhY5mx8imsSHhYhTe9aw+JtRvJdvaAEDj1NYQmthKcMK6AGJm+3vAq8MAPdJ42AyTWb2bXv3+LriVLscojSH9nyGiLrWH/2+T8Wlxq2y7iq9ZSefKxBS+plSI4viUfH4bdnmtm+rX+/T0jN2au3b3nngXsu28hbk+fMfncXqJRFg3athDigBslhTHZvfMXUnnKcQPF0Fy3RmmzvX3wLT5vPzBowxlywL2+ftp/8Rh771tI8s1t2FUV2NWV7wrwnFgIUdJWWdMQiTH5gbtomjcXPIVG75epFZUhjYycZPd10LHoKdp+8gjJDZuR4TJkWShfDX43ZPBWWVvDakeIMz0zjUVzkdYaK1LG9pu/jIrFab7pyrymCvb9GngMsEHzMdcbzLtOJkt0+V/pevQZun/zAumde5DhEHZdDdorXvUdTRGgHCEsV+vVNoJlEnGmRiP2t79Ma39Lm2D7575K99O/p+Xmq6g69UMl59zMnnbiq9fTt2w5fctWkHhjEyqVxoqEceqr91vufjdEo5Fm9/mykR2Y8P3ajfYjhKBs6mQqTvggkZlH4jTWYVWUIxwblUjh9feTbesiuWUHifWbSW3aTqatE53JIkNBwx+kLLJN/t0GX3hgQgAsr575kxphzSv1yIywpGnjJ1PoVNrsBc7ldX/LC57Kd4Kk4yCCAaTjgBQmAI5wN9doiUa7NcKxe7T30+N7V1/9zg5N5c7/5A4zmca+caXcKUOdu3ZoB51GU4odmpIwVx4fX9eWUt7lQSFErjNX0ojKbIjWrt/D83l9vq/nmk2Sf2szLybm2Bw6KIRIKe/y4+Pr2mCulILFnmau9eHouqV9yru2TEjLQUqNdnWpi+r3sBi7066DlGVCWn3KuzZ/ZpDF3v8fnS288e/48HRO/t6Oz/8PVOJmpjpYSyAAAAAASUVORK5CYII="
 
 
-VERSION = "7.6"
+VERSION = "7.7"
 LATEST = "https://api.github.com/repos/ksexodus-source/BBossMacro/releases/latest"
 
 
@@ -231,7 +231,8 @@ class App(tk.Tk):
         self.listbox.place(x=x, y=y - 45, width=x2 - x, height=y2 - y)
         self.listbox.bind("<Double-Button-1>", lambda _: self.edit())
 
-        menus = [(("นำเข้า .mgp", self.import_mgp), ("ออก", self.close)),
+        menus = [(("ส่งออกมาโครที่เลือก", self.export_macro), ("นำเข้ามาโคร (.bboss / .mgp)", self.import_mgp),
+                  ("ออก", self.close)),
                  (("ตั้งปุ่มอัด", lambda: self.set_key("rec_key")),
                   ("ตั้งปุ่มหยุด", lambda: self.set_key("stop_key"))),
                  (("วิธีใช้", self.help), ("เช็กอัปเดต", lambda: self.check_update(True)))]
@@ -313,9 +314,38 @@ class App(tk.Tk):
             del self.data["macros"][i]
             self.save()
 
+    def export_macro(self):
+        i = self.selected()
+        if i is None:
+            messagebox.showinfo("ส่งออก", "เลือกมาโครในรายการก่อน")
+            return
+        m = self.data["macros"][i]
+        safe = "".join(c for c in m["name"] if c not in '\\/:*?"<>|')
+        path = filedialog.asksaveasfilename(defaultextension=".bboss", initialfile=safe,
+                                            filetypes=[("B-Boss Macro", "*.bboss")])
+        if path:
+            try:
+                Path(path).write_text(json.dumps(m, ensure_ascii=False, indent=2), encoding="utf-8")
+            except OSError as error:
+                messagebox.showerror("ส่งออกไม่ได้", str(error))
+
     def import_mgp(self):
-        path = filedialog.askopenfilename(filetypes=[("Macro", "*.mgp"), ("ทุกไฟล์", "*.*")])
+        path = filedialog.askopenfilename(filetypes=[("Macro", "*.bboss *.mgp"), ("ทุกไฟล์", "*.*")])
         if not path:
+            return
+        if path.lower().endswith(".bboss"):
+            try:
+                m = json.loads(Path(path).read_text(encoding="utf-8-sig"))
+                new = dict(name=str(m["name"]), trigger=str(m["trigger"]), keys=str(m["keys"]),
+                           slot=str(m["slot"]), play=m["play"], count=max(1, int(m["count"])),
+                           gap=max(10, int(m["gap"])), hold=max(10, int(m["hold"])))
+                if new["play"] not in PLAYS:
+                    raise ValueError("โหมดไม่ถูกต้อง")
+                parse(new["keys"], new["slot"])
+            except (OSError, ValueError, KeyError, TypeError) as error:
+                messagebox.showerror("นำเข้าไม่ได้", str(error))
+                return
+            self.editor(None, new)
             return
         try:
             trigger, count, steps = read_mgp(path)
