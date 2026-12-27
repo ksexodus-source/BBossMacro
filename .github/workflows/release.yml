@@ -1,0 +1,19 @@
+name: Release
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install keyboard mouse pyinstaller
+      - run: pyinstaller --onefile --noconsole --name BBossMacro --icon bboss.ico bboss_app.py
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $v = (Select-String -Path bboss_app.py -Pattern '^VERSION = "(.+)"').Matches.Groups[1].Value
+          gh release create "v$v" dist/BBossMacro.exe --title "v$v" --generate-notes
